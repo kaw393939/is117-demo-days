@@ -46,7 +46,7 @@ You are building **three projects with two versions each**. Comparing alternativ
 
 The practice reviews are about what you tried and learned. Final assessments use the finished work and your Demo Day explanation.
 
-Each final assessment reuses the finished site, existing code and process links, your actual contribution, and your explanation. A **No submission** row is not a new upload or an earlier hand-in. Use Canvas for deadlines, points, category weights, and feedback.
+Each final assessment reuses the finished site, existing code and process links, your actual contribution, and your explanation. Submit the direct URL of the matching portfolio page for each final in Canvas. Link the live work and code, and show what changed after review with links to the relevant GitHub issues or changes. For group work, each student submits their own portfolio page and explains their own contribution. Use Canvas for deadlines, points, category weights, and feedback.
 
 ## How each step is graded
 
@@ -73,7 +73,7 @@ Be ready to open one piece of evidence, explain the choice it changed, and say w
 
 **Attendance is required.** We will provide [class time for partner work and feedback](/course/schedule). Bring your work and a task for someone to try. Give feedback as well as receive it.
 
-For each final project, keep the **chosen live version, alternate version, repository, and short process document** linked in your existing review record. Include actual checks, AI use, and remaining limits. Each group member adds a contribution statement. Your portfolio also needs your résumé, actual GitHub and LinkedIn profiles, all three project repository links, and both project stories. [Check every final link](/projects/portfolio#portfolio-ready-checklist). The final assessment uses these same links; do not upload a second individual report.
+For each final project, keep the **chosen live version, alternate version, repository, and short process document** linked in your existing review record. Include actual checks, AI use, and remaining limits. Each group member adds a contribution statement. Your portfolio also needs your résumé, actual GitHub and LinkedIn profiles, all three project repository links, and both project stories. [Check every final link](/projects/portfolio#portfolio-ready-checklist). Use this evidence in the portfolio page you submit for the final; no separate report or slide deck is required.
 
 Use **Canvas** for presentation logistics and signup instructions. Earlier assignments keep their original criteria.
 

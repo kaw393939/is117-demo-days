@@ -6,9 +6,9 @@ Start with a problem your project solves. Show someone doing one useful thing, t
 
 **Canvas is the only source for dates, slots, length, and delivery details.** Choose your section: [005](/demo-days/section-005) · [007](/demo-days/section-007).
 
-## Required PowerPoint support
+## Prepare your demo {#required-powerpoint-support}
 
-Keep the slides short enough to leave time for the live work and questions. Prepare one short individual deck for both solo projects (T-shirt store and portfolio), and one shared deck per team for the group project. Check your final-product assignments in Canvas for the requirements.
+Slides are optional. A portfolio page, screenshots, or simple visuals can support the live work. Keep text short and leave room for questions.
 
 - **Problem:** Who needed your site, and what were they trying to do?
 - **Solution:** Let us see the task from start to finish.
@@ -16,6 +16,10 @@ Keep the slides short enough to leave time for the live work and questions. Prep
 - **Next step:** What would you improve, and why? In a group, say what each person built and reviewed.
 
 For example: “Our classmate picked a size but couldn't find the measurements. We moved the guide next to the size buttons. On the retest, they picked a size without asking.” [See a worked example](/examples/submissions/campus-cotton#_4-get-feedback-and-improve).
+
+## Submit the portfolio page URL
+
+For each Canvas final, submit the direct URL of the matching page on your portfolio, not your homepage or a slide deck. Link the live work and code, and show what changed after review with links to the relevant GitHub issues or changes. For group work, each student submits their own portfolio page and explains their own contribution. Choose [Section 005](/demo-days/section-005) or [Section 007](/demo-days/section-007) for the assignment links.
 
 ## Request a slot
 
@@ -29,7 +33,7 @@ Follow the current signup, confirmation, and change instructions in **Canvas**. 
 
 ## Before you present
 
-- Open the site, repository, and evidence links from the same record you submitted.
+- Open the site, repository, and evidence links from the portfolio page you submit.
 - Try the main workflow yourself. For the T-shirt shop, save one fake order on the published site. Reload and find it again in history.
 - Rehearse one change and its retest. Explain your own choices and where AI helped.
-- Check Canvas for the due date, assessment details, and any instructions for a remaining presentation or redo. The no-submission final rows reuse your existing work; no extra report or upload is needed. [See the rubric](/course/milestones#how-each-step-is-graded).
+- Check Canvas for the due date, assessment details, and any instructions for a remaining presentation or redo. There is no separate in-class final or test. Only students who receive a zero attend the Zoom redo at the final-exam time; see your section’s Canvas announcement. [See the rubric](/course/milestones#how-each-step-is-graded).

@@ -8,7 +8,7 @@ Use the guide below to do the work. Pick your current step: [Research](#research
 
 ## Find your Canvas assignment
 
-Open the checkpoint for your project. Submit Portfolio Research privately in Canvas. The final assessment rows use your existing work and presentation.
+Open the checkpoint for your project. Submit Portfolio Research privately in Canvas. For each final, submit the direct portfolio page URL. [Section 005 final hand-ins](/demo-days/section-005).
 
 <CanvasCheckpointLinks section="005" />
 
@@ -58,7 +58,7 @@ Bring your latest work. Give a classmate one task without coaching, watch what h
 
 ## Progress reviews and final assessments
 
-[Review what counts as evidence](/course/milestones#how-each-step-is-graded). [Prepare your demo and slides](/demo-days/), then open [your section’s Demo Day instructions in Canvas](https://njit.instructure.com/courses/70710/pages/is117-005-demo-days-finish-and-present) for presentation details.
+[Review what counts as evidence](/course/milestones#how-each-step-is-graded). [Prepare your demo (slides optional)](/demo-days/), then open [your section’s Demo Day instructions in Canvas](https://njit.instructure.com/courses/70710/pages/is117-005-demo-days-finish-and-present) for presentation details.
 
 ## Keep submissions small
 
